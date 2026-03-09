@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Xee Blog</title>
+    <link>https://shunxee.xyz</link>
+    <description>A Xee&apos;s blog.</description>
+    <item>
+      <title>Test GFM</title>
+      <link>https://shunxee.xyz/blog/test-gfm/</link>
+      <guid>https://shunxee.xyz/blog/test-gfm/</guid>
+      <pubDate>Fri, 06 Mar 2026 00:00:00 GMT</pubDate>
+      <description>这是一篇文章，用于测试 markdowm-gfm。</description>
+    </item>
+    <item>
+      <title>Hello World</title>
+      <link>https://shunxee.xyz/blog/hello_world/</link>
+      <guid>https://shunxee.xyz/blog/hello_world/</guid>
+      <pubDate>Fri, 06 Mar 2026 00:00:00 GMT</pubDate>
+      <description>我的第一篇博客文章，用纯 Markdown 驱动 Next.js SSG。</description>
+    </item>
+  </channel>
+</rss>

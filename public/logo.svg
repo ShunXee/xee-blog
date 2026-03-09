@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <g class="orbits" stroke-width="4">
+      <ellipse cx="110" cy="110" rx="36" ry="78"/>
+      <ellipse cx="110" cy="110" rx="36" ry="78" transform="rotate(45 110 110)"/>
+      <ellipse cx="110" cy="110" rx="36" ry="78" transform="rotate(90 110 110)"/>
+      <ellipse cx="110" cy="110" rx="36" ry="78" transform="rotate(135 110 110)"/>
+    </g>
+
+    <g class="mark" stroke-width="4">
+      <polygon
+        transform="rotate(45 110 110)"
+        points="110,82 115,105 138,110 115,115 110,138 105,115 82,110 105,105"
+      />
+    </g>
+  </g>
+</svg>
