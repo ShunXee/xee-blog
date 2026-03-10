@@ -2,6 +2,7 @@
 import ColorBends from "@/components/home/color-bends";
 
 export function HomeBackground() {
+
   return (
     <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 overflow-hidden h-130 sm:h-155 lg:h-190 xl:h-215">
       <ColorBends

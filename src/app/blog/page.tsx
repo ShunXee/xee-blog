@@ -1,6 +1,7 @@
 import Link from "next/link";
-import type { Metadata } from "next";
 import { getAllPostsMeta } from "@/lib/posts";
+import { PostCard } from "@/components/posts/post-card";
+import Button from "@/components/ui/button";
 
 export const dynamic = "error";
 
@@ -8,50 +9,43 @@ export default function BlogIndexPage() {
   const posts = getAllPostsMeta();
 
   return (
-    <main>
-      <div className="flex items-end justify-between">
-        <h1 className="text-3xl font-semibold tracking-tight">Blog</h1>
-        <Link className="text-sm text-zinc-400 hover:text-zinc-200" href="/">
-          Home
-        </Link>
-      </div>
+    <main className="pb-16 pt-6">
+      <section>
+        <div className="flex items-start justify-between gap-6">
+          <div>
+            <p className="text-sm uppercase tracking-[0.18em] text-zinc-500">
+              Archive
+            </p>
 
-      <div className="mt-10 space-y-6">
-        {posts.map((p) => (
-          <article
-            key={p.slug}
-            className="rounded-2xl border border-zinc-800/60 bg-zinc-950/40 p-5 shadow-sm"
-          >
-            <div className="flex items-center justify-between gap-4">
-              <h2 className="text-lg font-medium tracking-tight">
-                <Link className="hover:underline" href={`/blog/${p.slug}`}>
-                  {p.title}
-                </Link>
-              </h2>
-              <time className="shrink-0 text-xs text-zinc-500">{p.date}</time>
-            </div>
+            <h1 className="mt-3 text-4xl font-semibold tracking-tight text-zinc-100">
+              Blog
+            </h1>
 
-            {p.description ? (
-              <p className="mt-2 text-sm leading-relaxed text-zinc-400">
-                {p.description}
-              </p>
-            ) : null}
+            <p className="mt-4 max-w-2xl text-sm leading-7 text-zinc-400 sm:text-base">
+              A collection of notes on frontend engineering, React, Next.js,
+              architecture, and the process of building on the web.
+            </p>
+          </div>
+          <Button asChild>
+            <Link href="/">
+              Home
+            </Link>
+          </Button>
+          
+        </div>
 
-            {p.tags?.length ? (
-              <div className="mt-3 flex flex-wrap gap-2">
-                {p.tags.map((t) => (
-                  <span
-                    key={t}
-                    className="rounded-full border border-zinc-800 px-2 py-0.5 text-xs text-zinc-400"
-                  >
-                    {t}
-                  </span>
-                ))}
-              </div>
-            ) : null}
-          </article>
-        ))}
-      </div>
+        <div className="mt-6 text-sm text-zinc-500">
+          {posts.length} {posts.length === 1 ? "post" : "posts"}
+        </div>
+      </section>
+
+      <section className="mt-10">
+        <div className="grid gap-6">
+          {posts.map((post) => (
+            <PostCard key={post.slug} post={post} />
+          ))}
+        </div>
+      </section>
     </main>
   );
 }

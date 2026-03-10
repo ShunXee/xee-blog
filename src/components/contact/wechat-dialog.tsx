@@ -112,6 +112,12 @@ function WeChatDialogContent({ open, onOpenChange }: WeChatDialogProps) {
 
 export function WeChatDialog() {
   const [open, setOpen] = useState(false);
+  const [portalRoot, setPortalRoot] = useState<HTMLElement | null>(null);
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setPortalRoot(document.body); 
+  }, []);
   return (
     <>
       <Button
@@ -125,10 +131,11 @@ export function WeChatDialog() {
         </span>
       </Button>
 
-      {createPortal(
+      {portalRoot ?
+      createPortal(
         <WeChatDialogContent open={open} onOpenChange={setOpen} />,
         document.body,
-      )}
+      ): null}
     </>
   );
 }

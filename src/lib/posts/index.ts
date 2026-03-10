@@ -52,33 +52,6 @@ export function getAllPostsMeta(): PostMeta[] {
   return posts;
 }
 
-async function highlightCodeBlocks(markdown: string): Promise<string> {
-  const codeBlockRegex = /```(\w+)?\n([\s\S]*?)```/g;
-
-  const matches = Array.from(markdown.matchAll(codeBlockRegex));
-
-  if (matches.length === 0) {
-    return markdown;
-  }
-
-  let result = markdown;
-
-  for (const match of matches) {
-    const fullMatch = match[0];
-    const lang = match[1] || "txt";
-    const code = match[2];
-
-    const highlighted = await codeToHtml(code, {
-      lang,
-      theme: "github-dark",
-    });
-
-    result = result.replace(fullMatch, highlighted);
-  }
-
-  return result;
-}
-
 export async function getPostBySlug(slug: string): Promise<{
   meta: PostMeta;
   contentHtml: string;
@@ -92,12 +65,10 @@ export async function getPostBySlug(slug: string): Promise<{
   const file = fs.readFileSync(fullPath, "utf8");
   const { data, content } = matter(file);
 
-  const contentWithHighlightedCode = await highlightCodeBlocks(content);
-
   const processed = await remark()
     .use(gfm)
-    .use(html, { sanitize: false })
-    .process(contentWithHighlightedCode);
+    .use(html)
+    .process(content);
 
   const meta: PostMeta = {
     slug,

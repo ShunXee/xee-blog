@@ -12,7 +12,7 @@ export function HeroScrollStage() {
     offset: ["start start", "end start"],
   });
 
-  const yRaw = useTransform(scrollYProgress, [0, 0.3], [300, 0]);
+  const yRaw = useTransform(scrollYProgress, [0, 0.3], [360, 0]);
   const y = useSpring(yRaw, {
     stiffness: 100,
     damping: 15,
