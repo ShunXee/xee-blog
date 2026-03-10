@@ -16,11 +16,6 @@ export function Hero() {
 
   return (
     <div>
-      <div className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/70 px-3 py-1 text-sm text-zinc-400">
-        <span className="inline-block h-2 w-2 rounded-full bg-emerald-400" />
-        Frontend Engineer · Builder · Designer
-      </div>
-
       <h1 className="mt-6 max-w-3xl text-5xl font-semibold tracking-tight text-white sm:text-6xl">
         Hi, I’m Xee.
         <span className="block text-zinc-300">
@@ -29,15 +24,19 @@ export function Hero() {
         </span>
       </h1>
 
-      <p className="mt-6 max-w-2xl text-base leading-8 text-zinc-400 sm:text-lg">
+      <p className="mt-12 max-w-2xl text-base leading-8 text-zinc-400 sm:text-lg">
         This blog is both a writing space and a long-term project where I refine
         structure, design, and implementation choices.
       </p>
+      <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/70 px-3 py-1 text-sm text-zinc-400">
+        <span className="inline-block h-2 w-2 rounded-full bg-emerald-400" />
+        Frontend Engineer · Builder · Designer
+      </div>
 
       <div className="mt-8 flex flex-wrap items-center gap-3">
         <Button asChild>
           <a
-            href="https://github.com/your-name"
+            href="https://github.com/ShunXee"
             target="_blank"
             rel="noreferrer"
             className="flex items-center gap-2"
@@ -51,7 +50,7 @@ export function Hero() {
           asChild
           className="bg-transparent text-zinc-300 hover:bg-zinc-900/80"
         >
-          <a href="mailto:your@email.com" className="flex items-center gap-2">
+          <a href="mailto:shunxee@foxmail.com" className="flex items-center gap-2">
             <Mail size={16} />
             Email
           </a>
