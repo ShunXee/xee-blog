@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
 import { SiteShell } from "@/components/site-shell";
 
 export const metadata: Metadata = {
@@ -31,12 +32,9 @@ export default function RootLayout({
   return (
     <html lang="zh-CN">
       <body>
-        <SiteShell>
-          <SiteHeader />
-          <div className="mx-auto max-w-7xl px-6">
-            <div className="pt-8 pb-12">{children}</div>
-          </div>
-        </SiteShell>
+        <SiteHeader />
+        <SiteShell>{children}</SiteShell>
+        <SiteFooter />
       </body>
     </html>
   );

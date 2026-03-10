@@ -5,18 +5,39 @@
     <link>https://shunxee.xyz</link>
     <description>A Xee&apos;s blog.</description>
     <item>
-      <title>Test GFM</title>
-      <link>https://shunxee.xyz/blog/test-gfm/</link>
-      <guid>https://shunxee.xyz/blog/test-gfm/</guid>
+      <title>Engineering as the pursuit of clarity</title>
+      <link>https://shunxee.xyz/blog/engineering-as-clarity/</link>
+      <guid>https://shunxee.xyz/blog/engineering-as-clarity/</guid>
+      <pubDate>Sun, 08 Mar 2026 00:00:00 GMT</pubDate>
+      <description>Why good engineering is often less about cleverness and more about clarity.</description>
+    </item>
+    <item>
+      <title>Learning through building</title>
+      <link>https://shunxee.xyz/blog/learning-through-building/</link>
+      <guid>https://shunxee.xyz/blog/learning-through-building/</guid>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 GMT</pubDate>
+      <description>Why building small projects is one of the most effective ways to learn engineering.</description>
+    </item>
+    <item>
+      <title>The hidden cost of abstraction</title>
+      <link>https://shunxee.xyz/blog/the-cost-of-abstraction/</link>
+      <guid>https://shunxee.xyz/blog/the-cost-of-abstraction/</guid>
+      <pubDate>Mon, 02 Mar 2026 00:00:00 GMT</pubDate>
+      <description>Abstraction is powerful, but it also introduces cognitive cost.</description>
+    </item>
+    <item>
+      <title>Designing React components that age well</title>
+      <link>https://shunxee.xyz/blog/react-component-design/</link>
+      <guid>https://shunxee.xyz/blog/react-component-design/</guid>
       <pubDate>Fri, 06 Mar 2026 00:00:00 GMT</pubDate>
-      <description>这是一篇文章，用于测试 markdowm-gfm。</description>
+      <description>Practical principles for building React components that remain maintainable as projects grow.</description>
     </item>
     <item>
       <title>Hello World</title>
       <link>https://shunxee.xyz/blog/hello_world/</link>
       <guid>https://shunxee.xyz/blog/hello_world/</guid>
       <pubDate>Fri, 06 Mar 2026 00:00:00 GMT</pubDate>
-      <description>我的第一篇博客文章，用纯 Markdown 驱动 Next.js SSG。</description>
+      <description>我的第一篇博客文章，纪念一下吧。</description>
     </item>
   </channel>
 </rss>

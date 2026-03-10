@@ -114,7 +114,7 @@ export async function getPostBySlug(slug: string): Promise<{
 }
 
 export function formatDate(date: string): string {
-  return new Intl.DateTimeFormat("zh-CN", {
+  return new Intl.DateTimeFormat("en-US", {
     year: "numeric",
     month: "long",
     day: "numeric",
