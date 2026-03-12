@@ -47,22 +47,22 @@ export function SiteHeader() {
             <Image
               src="/logo.svg"
               className={cn(
-                "rounded-full border border-zinc-800 bg-zinc-900/80",
-                "p-0 transition-all duration-300",
-                "group-hover:-translate-y-1 group-hover:border-zinc-700 group-hover:bg-zinc-800",
+                "rounded-2xl p-0.5 border border-zinc-800 bg-zinc-900/80",
+                "transition-all duration-300",
+                "group-hover:-translate-y-1",
               )}
               alt="xee blog"
-              width={40}
-              height={40}
+              width={50}
+              height={50}
             />
-            <span
+            {/* <span
               className={cn(
                 "p-0.5 transition-all duration-300",
                 "text-3xl leading-none font-bold tracking-tight group-hover:-translate-y-1",
               )}
             >
-              xee.blog
-            </span>
+              XEE LAB
+            </span> */}
           </Link>
 
           <nav className="hidden items-center gap-3 md:flex lg:flex">

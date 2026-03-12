@@ -1,17 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
-  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
-    <g class="orbits" stroke-width="4">
-      <ellipse cx="110" cy="110" rx="36" ry="78"/>
-      <ellipse cx="110" cy="110" rx="36" ry="78" transform="rotate(45 110 110)"/>
-      <ellipse cx="110" cy="110" rx="36" ry="78" transform="rotate(90 110 110)"/>
-      <ellipse cx="110" cy="110" rx="36" ry="78" transform="rotate(135 110 110)"/>
-    </g>
+<svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="160" rx="24" fill="#000" />
 
-    <g class="mark" stroke-width="4">
-      <polygon
-        transform="rotate(45 110 110)"
-        points="110,82 115,105 138,110 115,115 110,138 105,115 82,110 105,105"
-      />
-    </g>
-  </g>
+  <!-- line 1: right aligned -->
+  <text
+    x="136"
+    y="72"
+    text-anchor="end"
+    fill="#fff"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="30"
+    font-weight="300"
+  >xee</text>
+
+  <!-- line 2: space-between effect inside px-6 content area -->
+  <text
+    x="24"
+    y="110"
+    fill="#fff"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="30"
+    font-weight="700"
+  >&gt;</text>
+
+  <text
+    x="136"
+    y="110"
+    text-anchor="end"
+    fill="#fff"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="30"
+    font-weight="700"
+  >.lab</text>
 </svg>
